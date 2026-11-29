@@ -5,3 +5,5 @@
 .role-config{margin:20px 0;padding:16px;background:#211a27;border-radius:8px}.role-config h3{margin-top:0}.role-config label{display:flex;align-items:center;justify-content:space-between;color:#cfc5d3;margin:6px 0;font-size:13px}.role-config input{width:55px;margin:0;padding:6px;background:#0e0b12;color:#fff;border:1px solid #3d3243;border-radius:5px}.role-config button{width:100%;margin-top:10px}
 
 .witch-actions{display:flex;gap:8px;justify-content:center;margin-top:10px}.witch-actions button{padding:9px 12px}
+
+.witch-actions{display:flex;gap:8px;justify-content:center;margin-top:10px}.witch-actions button{padding:9px 12px}
