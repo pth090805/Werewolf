@@ -7,6 +7,7 @@ function Lobby({room,me,onStart,onReady,chat,msg,setMsg,send}:any){const default
   const [notice,setNotice]=useState('');
   const [seconds,setSeconds]=useState(15);
   const activeRole=room.action as string|undefined;
+  const seerResults=Object.entries(me.seerSeen||{}).map(([id,role])=>{const player=room.players.find((p:P)=>p.id===id);return player?`${player.name}: ${role}`:''}).filter(Boolean);
   const isNight=room.phase==='night';
   const canAct=isNight&&me.alive&&me.role===activeRole;
   useEffect(()=>{const tick=setInterval(()=>setSeconds(Math.max(0,Math.ceil(((room.deadline||Date.now())-Date.now())/1000))),250);return()=>clearInterval(tick)},[room.deadline]);
