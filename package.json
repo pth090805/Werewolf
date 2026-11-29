@@ -6,7 +6,7 @@
     "dev:server": "tsx backend/src/server.ts",
     "dev:client": "vite frontend --host 0.0.0.0",
     "build": "vite build frontend",
-    "start": "tsx backend/src/server.ts"
+    "start": "node node_modules/tsx/dist/cli.mjs backend/src/server.ts"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
